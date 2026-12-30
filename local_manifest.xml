@@ -123,8 +123,8 @@
              revision="8643417d5940684890bcbafb8804d6cdc2d8744b"
              clone-depth="1" />
     <project path="device/xiaomi/creek-kernel"
-             name="android_kernel_xiaomi_creek"
-             remote="crdroidandroid"
+             name="device_xiaomi_creek-kernel"
+             remote="kusonekoworld-max"
              revision="kernel-pin"
              clone-depth="1" />
 
