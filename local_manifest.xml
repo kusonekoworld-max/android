@@ -114,8 +114,8 @@
 
     <project path="kernel/xiaomi/creek"
              name="android_kernel_xiaomi_creek"
-             remote="crdroidandroid"
-             revision="17.0"
+             remote="kusonekoworld-max"
+             revision="lineage-24.0"
              clone-depth="1" />
     <project path="kernel/xiaomi/creek/src/wlan-src"
              name="vendor_qcom_opensource_wlan"
