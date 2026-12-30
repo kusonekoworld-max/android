@@ -19,9 +19,6 @@
             clone-depth="1" />
 
 
-    <!-- Kernel -->
-    
-
     <!-- Device Tree -->
     <project path="device/xiaomi/creek"
              name="android_device_xiaomi_creek"
@@ -67,29 +64,34 @@
              remote="kusonekoworld-max"
              revision="dolby-sony-creek" />
 
+    <project path="hardware/qcom-caf/sm6225/audio/primary-hal"
+             name="hardware_qcom-caf_sm6225_audio_primary-hal"
+             remote="XiaomiCreek"
+             revision="konekodev" />
+
+    <project path="hardware/qcom-caf/sm6225/common"
+             name="hardware_qcom-caf_sm6225_common"
+             remote="kusonekoworld-max"
+             revision="konekodev" />
+
     <project path="hardware/qcom-caf/sm6225/audio/agm"
              name="hardware_qcom-caf_sm6225_audio_agm"
-             remote="XiaomiCreek"
-             revision="16-qpr2" />
+             remote="kusonekoworld-max"
+             revision="konekodev" />
 
     <project path="hardware/qcom-caf/sm6225/audio/pal"
              name="hardware_qcom-caf_sm6225_audio_pal"
-             remote="XiaomiCreek"
-             revision="16-qpr2" />
+             remote="kusonekoworld-max"
+             revision="konekodev" />
 
     <project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr"
              name="hardware_qcom-caf_sm6225_data-ipa-cfg-mgr"
-             remote="XiaomiCreek"
-             revision="16-qpr2" />
+             remote="kusonekoworld-max"
+             revision="konekodev" />
 
     <project path="hardware/qcom-caf/sm6225/dataipa"
              name="hardware_qcom-caf_sm6225_dataipa"
-             remote="XiaomiCreek"
-             revision="16-qpr2" />
-
-    <project path="hardware/qcom-caf/sm6225/display"
-             name="hardware_qcom_display"
-             remote="XiaomiCreek"
+             remote="kusonekoworld-max"
              revision="konekodev" />
 
     <project path="hardware/qcom-caf/sm6225/media"
@@ -97,19 +99,37 @@
              remote="XiaomiCreek"
              revision="sixteen" />
 
-    <project path="hardware/qcom-caf/sm6225/audio/primary-hal"
-             name="hardware_qcom-caf_sm6225_audio_primary-hal"
-             remote="XiaomiCreek"
-             revision="16-qpr2" />
-
-    
-
+    <!-- Creek Kernel Repos -->
+    <project path="kernel_xiaomi_creek"
+             name="kusonekoworld-max/android_kernel_xiaomi_creek"
+             remote="kusonekoworld-max"
+             revision="lineage-24.0" />
+    <project path="kernel_xiaomi_creek_mod"
+             name="kusonekoworld-max/android_kernel_xiaomi_creek-modules"
+             remote="kusonekoworld-max"
+             revision="lineage-24.0" />
+    <project path="kernel_xiaomi_creek_dtrees"
+             name="kusonekoworld-max/android_kernel_xiaomi_creek-devicetrees"
+             remote="kusonekoworld-max"
+             revision="lineage-24.0" />
 
     <remote name="MiCode" fetch="https://github.com/MiCode" />
     <remote name="kusonekoworld-max" fetch="https://github.com/kusonekoworld-max" />
 
-    <project path="kernel/xiaomi/creek" name="android_kernel_xiaomi_creek" remote="crdroidandroid" revision="17.0" clone-depth="1" />
-    <project path="kernel/xiaomi/creek/src/wlan-src" name="vendor_qcom_opensource_wlan" remote="MiCode" revision="8643417d5940684890bcbafb8804d6cdc2d8744b" clone-depth="1" />
-    <project path="device/xiaomi/creek-kernel" name="android_kernel_xiaomi_creek" remote="crdroidandroid" revision="34a28183520db82c50b9cb4ab5eb420c37814566" clone-depth="1" />
+    <project path="kernel/xiaomi/creek"
+             name="android_kernel_xiaomi_creek"
+             remote="crdroidandroid"
+             revision="17.0"
+             clone-depth="1" />
+    <project path="kernel/xiaomi/creek/src/wlan-src"
+             name="vendor_qcom_opensource_wlan"
+             remote="MiCode"
+             revision="8643417d5940684890bcbafb8804d6cdc2d8744b"
+             clone-depth="1" />
+    <project path="device/xiaomi/creek-kernel"
+             name="android_kernel_xiaomi_creek"
+             remote="crdroidandroid"
+             revision="34a28183520db82c50b9cb4ab5eb420c37814566"
+             clone-depth="1" />
 
 </manifest>
