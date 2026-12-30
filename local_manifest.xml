@@ -62,7 +62,7 @@
 
     <project path="hardware/qcom-caf/sm6225/audio/primary-hal"
              name="hardware_qcom-caf_sm6225_audio_primary-hal"
-             remote="XiaomiCreek"
+             remote="kusonekoworld-max"
              revision="konekodev" />
 
     <project path="hardware/qcom-caf/sm6225/common"
@@ -92,20 +92,20 @@
 
     <project path="hardware/qcom-caf/sm6225/media"
              name="android_hardware_qcom-caf_sm6225_media"
-             remote="XiaomiCreek"
+             remote="kusonekoworld-max"
              revision="konekodev" />
 
     <!-- Creek Kernel Repos -->
     <project path="kernel_xiaomi_creek"
-             name="kusonekoworld-max/android_kernel_xiaomi_creek"
+             name="android_kernel_xiaomi_creek"
              remote="kusonekoworld-max"
              revision="lineage-24.0" />
     <project path="kernel_xiaomi_creek_mod"
-             name="kusonekoworld-max/android_kernel_xiaomi_creek-modules"
+             name="android_kernel_xiaomi_creek-modules"
              remote="kusonekoworld-max"
              revision="lineage-24.0" />
     <project path="kernel_xiaomi_creek_dtrees"
-             name="kusonekoworld-max/android_kernel_xiaomi_creek-devicetrees"
+             name="android_kernel_xiaomi_creek-devicetrees"
              remote="kusonekoworld-max"
              revision="lineage-24.0" />
 
