@@ -6,10 +6,6 @@
             fetch="https://github.com/XiaomiCreek"
             clone-depth="1" />
 
-    <remote name="saroj-nokia"
-            fetch="https://github.com/saroj-nokia"
-            clone-depth="1" />
-
     <remote name="crdroidandroid"
             fetch="https://github.com/crdroidandroid"
             clone-depth="1" />
@@ -44,11 +40,6 @@
              remote="kusonekoworld-max"
              revision="17" />
 
-    <project path="vendor"
-             name="keys-for-lineage20"
-             remote="saroj-nokia"
-             revision="main" />
-
     <!-- Xiaomi Hardware -->
     <project path="hardware/xiaomi"
              name="hardware_xiaomi"
@@ -70,34 +61,34 @@
     <!-- Qualcomm Audio -->
     <project path="hardware/qcom-caf/sm6225/audio/primary-hal"
              name="hardware_qcom-caf_sm6225_audio_primary-hal"
-             remote="kusonekoworld-max"
+             remote="XiaomiCreek"
              revision="cnb-q2" />
 
     <project path="hardware/qcom-caf/sm6225/audio/agm"
              name="hardware_qcom-caf_sm6225_audio_agm"
-             remote="kusonekoworld-max"
+             remote="XiaomiCreek"
              revision="16-qpr2" />
 
     <project path="hardware/qcom-caf/sm6225/audio/pal"
              name="hardware_qcom-caf_sm6225_audio_pal"
-             remote="kusonekoworld-max"
+             remote="XiaomiCreek"
              revision="16-qpr2" />
 
     <!-- Qualcomm Data IPA -->
     <project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr"
              name="hardware_qcom-caf_sm6225_data-ipa-cfg-mgr"
-             remote="kusonekoworld-max"
+             remote="XiaomiCreek"
              revision="cnb-q2" />
 
     <project path="hardware/qcom-caf/sm6225/dataipa"
              name="hardware_qcom-caf_sm6225_dataipa"
-             remote="kusonekoworld-max"
+             remote="XiaomiCreek"
              revision="16-qpr2" />
 
     <!-- Qualcomm Media -->
     <project path="hardware/qcom-caf/sm6225/media"
              name="android_hardware_qcom-caf_sm6225_media"
-             remote="kusonekoworld-max"
+             remote="XiaomiCreek"
              revision="sixteen" />
 
     <!-- Creek OSS Kernel -->
